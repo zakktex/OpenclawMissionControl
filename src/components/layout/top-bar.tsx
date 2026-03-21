@@ -6,6 +6,8 @@ import { GlowText } from "@/components/ui/glow-text";
 const pageTitles: Record<string, string> = {
   "/": "Mission Control",
   "/workshop": "Workshop",
+  "/clients": "Clients",
+  "/usage": "Usage",
 };
 
 export function TopBar() {

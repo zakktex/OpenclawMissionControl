@@ -43,14 +43,14 @@ const navItems: NavItem[] = [
     label: "Clients",
     href: "/clients",
     icon: <Users className="h-4 w-4" />,
-    enabled: false,
+    enabled: true,
   },
   {
     id: "usage",
     label: "Usage",
     href: "/usage",
     icon: <BarChart3 className="h-4 w-4" />,
-    enabled: false,
+    enabled: true,
   },
   {
     id: "cron",
