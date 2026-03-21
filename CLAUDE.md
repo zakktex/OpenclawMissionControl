@@ -29,7 +29,7 @@ OpenClaw Mission Control — a Stark-inspired command center for managing an AI 
 
 ## Current focus
 
-Phase 1: Foundation — Next.js + Tailwind project setup, Liquid Glass design system, WebSocket connection to OpenClaw gateway, boot sequence animation, and system overview panel (agent cards, gateway status, channel status). Get something visual and functional on screen before building the Workshop, Clients, or any other tabs.
+Phase 1 Foundation + UI overhaul complete (2026-03-20), all uncommitted. Sidebar layout with glass panels confirmed good by user. Boot sequence scrapped for now. Next session: commit all code, then begin Phase 2 (Workshop & Agents — kanban task board, agent management, approval queue, activity feed).
 
 ---
 
