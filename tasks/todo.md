@@ -27,10 +27,30 @@
 - [x] Refine glass CSS (brighter borders, more visible card edges)
 - [x] Verify: clean build, sidebar renders, HUD layout correct
 
+## Phase 2: Workshop & Agents
+
+- [x] Install dependencies (dnd-kit, shadcn dialog/input/textarea/select/label)
+- [x] Set up App Router routing (shared AppShell layout, /workshop route)
+- [x] Update sidebar with next/link + usePathname routing, enable Workshop tab
+- [x] Liquid glass styling on sidebar nav items
+- [x] Create workshop types (Task, ApprovalItem, ActivityEvent)
+- [x] Create mock workshop data (9 tasks, 2 approvals, 12 activity events)
+- [x] Create workshop Zustand store with all actions
+- [x] Build kanban board with dnd-kit drag-and-drop (3 columns)
+- [x] Build task cards with priority badges, momentum/relevance scores
+- [x] Build task create dialog (full form with sliders)
+- [x] Build task detail dialog (markdown report, move/delete actions)
+- [x] Build approval queue with approve/reject buttons
+- [x] Build agent management section with start/stop, model badges
+- [x] Build activity feed with color-coded event timeline
+- [x] Wire up workshop page layout (kanban + activity sidebar)
+- [x] Verify: clean build, routing works, drag-and-drop functional
+
 ## Completed
 
 Phase 1 Foundation — all deliverables complete. 2026-03-20.
 Phase 1.5 UI Overhaul — sidebar layout, boot sequence removed. 2026-03-20.
+Phase 2 Workshop & Agents — kanban, approvals, agent mgmt, activity feed. 2026-03-20.
 
 ## Review — Session 1 (2026-03-20)
 

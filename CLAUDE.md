@@ -29,7 +29,7 @@ OpenClaw Mission Control — a Stark-inspired command center for managing an AI 
 
 ## Current focus
 
-Phase 1 Foundation + UI overhaul complete (2026-03-20), all uncommitted. Sidebar layout with glass panels confirmed good by user. Boot sequence scrapped for now. Next session: commit all code, then begin Phase 2 (Workshop & Agents — kanban task board, agent management, approval queue, activity feed).
+Phase 1 + Phase 2 complete (2026-03-20). HUD dashboard with liquid glass sidebar, Workshop page with kanban drag-and-drop, approval queue, agent management, and activity feed. Next: Phase 3 (Client CRM, Usage Tracker, or further polish).
 
 ---
 
